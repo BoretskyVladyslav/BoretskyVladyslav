@@ -16,8 +16,6 @@ Production web products and Python automation: Next.js and TypeScript for the in
 | [rhl-team-wp-theme](https://github.com/BoretskyVladyslav/rhl-team-wp-theme) | Pixel-perfect corporate site | Vanilla JS, SCSS, PHP | [rhl.kiev.ua](https://rhl.kiev.ua/) |
 | [wp-cleaning-booking-system](https://github.com/BoretskyVladyslav/wp-cleaning-booking-system) | Dynamic pricing and Stripe booking | WordPress, PHP, ACF, Stripe | [olalacleaning.com](https://olalacleaning.com/) |
 | [dp-document-warsaw-slot-monitor](https://github.com/BoretskyVladyslav/dp-document-warsaw-slot-monitor) | Telegram monitor for a document queue | Python, aiogram 3, Playwright | — |
-| [ecommerce_monitor](https://github.com/BoretskyVladyslav/ecommerce_monitor) | Marketplace inventory and price tracking | Python, Playwright | — |
-| [prom-import-proxy](https://github.com/BoretskyVladyslav/prom-import-proxy) | Prom.ua catalog to XML, plus an image proxy | Python, PHP | — |
 
 ## Stack
 
