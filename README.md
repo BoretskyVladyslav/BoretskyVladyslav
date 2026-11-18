@@ -25,4 +25,4 @@ and **Headless CMS** architecture. Every repo here is a live, deployed product.
 
 ### 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/vladyslav-boretsky) · boretskyvladyslav@gmail.com
+[LinkedIn](https://linkedin.com/in/vladyslav-boretsky) · workspacetechdef@gmail.com
