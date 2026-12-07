@@ -23,4 +23,4 @@ Next.js, TypeScript, Python, aiogram 3, FastAPI, Playwright, Claude API, OpenAI 
 
 ## Contact
 
-LinkedIn · workspacetechdef@gmail.com
+LinkedIn · boretskyvladyslav@gmail.com
